@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - Smart To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>📅 TaskFlow</h1>
+      <div class="header-buttons">
+        <button id="theme-toggle">🌙</button>
+        <button id="view-toggle">🗒️ List View</button>
+      </div>
+    </header>
+
+    <!-- Task Input -->
+    <div class="task-input">
+      <input type="text" id="task-input" placeholder="Enter your task..." />
+      <input type="datetime-local" id="task-time" />
+      <button id="add-btn">Add</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="task-list" class="view-section"></ul>
+
+    <!-- Calendar View -->
+    <div id="calendar-view" class="calendar view-section hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
